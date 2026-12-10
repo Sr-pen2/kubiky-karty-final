@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+
+<meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Дізнайтеся, як працює навчальний проєкт «Кубики&Карти».">
+  <title>Про нас | Кубики&amp;Карти</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tailwind.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/feedback.css">
+  <script src="js/landing.js" defer></script>
+  <script src="js/validation.js" defer></script>
+  <link rel="stylesheet" href="css/lab12.css">
+  <link rel="stylesheet" href="css/selfwork.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти до основного вмісту</a>
+<header class="bg-cream text-[#1E1B24] shadow-sm">
+  <div class="mx-auto max-w-[1200px] px-5">
+
+    <div class="flex min-h-16 md:min-h-[76px] items-center justify-between gap-4">
+
+      <a href="index.html"
+         class="flex items-center gap-2 text-lg font-extrabold">
+        <span class="text-2xl" aria-hidden="true">🎲</span>
+        <span>Кубики&amp;Карти</span>
+      </a>
+
+      <nav class="hidden items-center gap-6 md:flex"
+           aria-label="Головна навігація">
+<a href="index.html">Головна</a>
+<a href="catalog.html">Каталог ігор</a>
+<a href="about.html" aria-current="page">Про нас</a>
+<a href="contacts.html">Контакти</a>
+</nav>
+
+      <a href="index.html#quiz"
+         class="hidden min-h-11 items-center justify-center
+                rounded-xl bg-primary px-5 py-3
+                font-semibold text-white transition-colors
+                hover:bg-primary-hover md:inline-flex">
+        Підібрати гру
+      </a>
+
+      <button id="tw-menu-toggle"
+              type="button"
+              class="inline-flex min-h-11 min-w-11 items-center
+                     justify-center rounded-lg text-2xl
+                     hover:bg-[#E8DED1] md:hidden"
+              aria-label="Відкрити меню"
+              aria-expanded="false"
+              aria-controls="tw-mobile-menu">
+        ☰
+      </button>
+
+    </div>
+
+    <nav id="tw-mobile-menu"
+         class="hidden flex-col gap-4 border-t
+                border-[#C9C1B7] py-5 md:hidden"
+         aria-label="Мобільна навігація">
+<a href="index.html">Головна</a>
+<a href="catalog.html">Каталог ігор</a>
+<a href="about.html" aria-current="page">Про нас</a>
+<a href="contacts.html">Контакти</a>
+</nav>
+
+  </div>
+</header>
+<main id="main">
+<section class="page-intro"><div class="container"><h1>Про нас</h1><p>«Кубики&Карти» допомагає друзям і родинам обрати гру для спільного вечора.</p></div></section><section class="about section-white" id="about" aria-labelledby="about-title">
+      <div class="container about-layout">
+        <div class="about-copy">
+          <h2 id="about-title">Більше, ніж просто настільні ігри</h2>
+          <p class="about-intro">Ми створили сервіс, який допомагає знаходити нові ігри, відкривати цікаві механіки та проводити більше часу разом із близькими.</p>
+          <h3>Як це працює?</h3>
+          <ol class="steps-list">
+            <li><span class="step-number">1</span><div><strong>Розкажіть про свою компанію</strong><p>Вкажіть кількість гравців, інтереси та бажаний формат гри.</p></div></li>
+            <li><span class="step-number">2</span><div><strong>Отримайте персональний підбір</strong><p>Пройдіть короткий квіз і дізнайтеся, яка гра підійде саме вам.</p></div></li>
+            <li><span class="step-number">3</span><div><strong>Відкривайте нові враження</strong><p>Отримайте бокс із грою та насолоджуйтеся спільним вечором.</p></div></li>
+          </ol>
+        </div>
+        <img class="about-image" src="assets/images/about-board-game.webp" width="770" height="770" alt="Настільна гра, розкладена на столі у затишній кімнаті" loading="lazy">
+      </div>
+    </section><section class="benefits section-cream" aria-labelledby="benefits-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="benefits-title">Чому обирають Кубики&amp;Карти?</h2>
+          <p>Ми подбали про все, щоб кожен ігровий вечір був особливим</p>
+        </div>
+        <div class="benefit-grid">
+          <article class="benefit-card">
+            <span class="line-icon" aria-hidden="true">▤</span>
+            <h3>Гнучка підписка</h3>
+            <p>Керуйте підпискою, змінюйте параметри та обирайте зручний формат.</p>
+          </article>
+          <article class="benefit-card">
+            <span class="line-icon play-icon" aria-hidden="true">▷</span>
+            <h3>Відеоправила</h3>
+            <p>Переглядайте відеоінструкції та швидше починайте грати.</p>
+          </article>
+          <article class="benefit-card">
+            <span class="line-icon" aria-hidden="true">☆</span>
+            <h3>Персональний підбір</h3>
+            <p>Ігри, підібрані відповідно до інтересів та вподобань вашої компанії.</p>
+          </article>
+          <article class="benefit-card">
+            <span class="line-icon" aria-hidden="true">✓</span>
+            <h3>Жодних дублікатів</h3>
+            <p>Ми враховуємо історію отриманих ігор, щоб уникати повторів.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+</main>
+<footer id="footer" class="	bg-dark px-5 py-12 text-white">
+
+  <div class="mx-auto max-w-[1200px]">
+
+    <div class="grid grid-cols-1 gap-8 md:grid-cols-3">
+
+      <!-- Бренд -->
+      <div>
+        <a href="index.html"
+           class="text-xl font-extrabold transition-colors
+                  hover:text-[#D1CDD5]">
+          🎲 Кубики&amp;Карти
+        </a>
+
+        <p class="mt-4 text-sm leading-relaxed text-[#D1CDD5]">
+          Знаходимо ідеальні настільні ігри
+          для ваших вечорів.
+        </p>
+      </div>
+
+      <!-- Навігація -->
+      <nav aria-label="Додаткова навігація">
+
+        <h2 class="mb-4 text-lg font-bold">
+          Навігація
+        </h2>
+
+        <ul class="space-y-3 text-sm text-[#D1CDD5]"><li><a href="index.html">Головна</a></li><li><a href="catalog.html">Каталог ігор</a></li><li><a href="about.html" aria-current="page">Про нас</a></li><li><a href="contacts.html">Контакти</a></li></ul>
+
+      </nav>
+
+    <div>
+        <h2 class="mb-4 text-lg font-bold">Медіа та розташування</h2>
+        <ul class="space-y-2 text-[#D1CDD5]">
+          <li><a class="hover:text-white" href="catalog.html#video">Відеоогляд</a></li>
+          <li><a class="hover:text-white" href="contacts.html#location">Карта та погода</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="mt-10 border-t border-white/20 pt-6
+                text-center text-sm text-[#D1CDD5]">
+
+      <p>© 2026 Кубики&amp;Карти. Усі права захищені.</p>
+
+    </div>
+
+  </div>
+
+</footer>
+</body>
+</html>

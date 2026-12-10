@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+
+<meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Настільні ігри для компаній різного віку, розміру й уподобань.">
+  <title>Каталог ігор | Кубики&amp;Карти</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tailwind.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/feedback.css">
+  <script src="js/landing.js" defer></script>
+  <script src="js/validation.js" defer></script>
+  <link rel="stylesheet" href="css/lab12.css">
+  <link rel="stylesheet" href="css/selfwork.css">
+  <script src="js/games.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти до основного вмісту</a>
+<header class="bg-cream text-[#1E1B24] shadow-sm">
+  <div class="mx-auto max-w-[1200px] px-5">
+
+    <div class="flex min-h-16 md:min-h-[76px] items-center justify-between gap-4">
+
+      <a href="index.html"
+         class="flex items-center gap-2 text-lg font-extrabold">
+        <span class="text-2xl" aria-hidden="true">🎲</span>
+        <span>Кубики&amp;Карти</span>
+      </a>
+
+      <nav class="hidden items-center gap-6 md:flex"
+           aria-label="Головна навігація">
+<a href="index.html">Головна</a>
+<a href="catalog.html" aria-current="page">Каталог ігор</a>
+<a href="about.html">Про нас</a>
+<a href="contacts.html">Контакти</a>
+</nav>
+
+      <a href="index.html#quiz"
+         class="hidden min-h-11 items-center justify-center
+                rounded-xl bg-primary px-5 py-3
+                font-semibold text-white transition-colors
+                hover:bg-primary-hover md:inline-flex">
+        Підібрати гру
+      </a>
+
+      <button id="tw-menu-toggle"
+              type="button"
+              class="inline-flex min-h-11 min-w-11 items-center
+                     justify-center rounded-lg text-2xl
+                     hover:bg-[#E8DED1] md:hidden"
+              aria-label="Відкрити меню"
+              aria-expanded="false"
+              aria-controls="tw-mobile-menu">
+        ☰
+      </button>
+
+    </div>
+
+    <nav id="tw-mobile-menu"
+         class="hidden flex-col gap-4 border-t
+                border-[#C9C1B7] py-5 md:hidden"
+         aria-label="Мобільна навігація">
+<a href="index.html">Головна</a>
+<a href="catalog.html" aria-current="page">Каталог ігор</a>
+<a href="about.html">Про нас</a>
+<a href="contacts.html">Контакти</a>
+</nav>
+
+  </div>
+</header>
+<main id="main">
+<section class="section-cream" id="catalog" aria-labelledby="catalog-title">
+  <div class="container"><div class="section-heading"><h1 id="catalog-title">Каталог ігор</h1>
+  <p>Порівняйте ігри за віком, розміром компанії та орієнтовною тривалістю партії.</p></div>
+  <p class="section-jump"><a href="index.html#quiz">Підібрати гру за параметрами →</a></p>
+  <div id="catalog-games" class="games-grid"></div>
+  <noscript>Для відображення карток каталогу ввімкніть JavaScript.</noscript>
+  </div></section><section class="section-white py-12 md:py-16" id="video" aria-labelledby="video-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="video-title">Відеоогляд настільної гри Dixit</h2>
+          <p>Познайомтеся з грою на асоціації та її доповненнями.</p>
+        </div>
+        <button type="button" class="embed-load" data-embed="video-frame" hidden>Завантажити відеоогляд</button>
+        <iframe id="video-frame" hidden class="mx-auto block aspect-video w-full max-w-3xl rounded-xl bg-dark shadow-card"
+                data-src="https://www.youtube-nocookie.com/embed/kImnhQJo7VU"
+                title="Dixit і його доповнення — відеоогляд Ігромаг"
+                loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+                allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+        <p class="mt-4 text-center"><a class="underline" href="https://www.youtube.com/watch?v=kImnhQJo7VU">Відкрити огляд на YouTube</a></p>
+      </div>
+    </section>
+</main>
+<footer id="footer" class="	bg-dark px-5 py-12 text-white">
+
+  <div class="mx-auto max-w-[1200px]">
+
+    <div class="grid grid-cols-1 gap-8 md:grid-cols-3">
+
+      <!-- Бренд -->
+      <div>
+        <a href="index.html"
+           class="text-xl font-extrabold transition-colors
+                  hover:text-[#D1CDD5]">
+          🎲 Кубики&amp;Карти
+        </a>
+
+        <p class="mt-4 text-sm leading-relaxed text-[#D1CDD5]">
+          Знаходимо ідеальні настільні ігри
+          для ваших вечорів.
+        </p>
+      </div>
+
+      <!-- Навігація -->
+      <nav aria-label="Додаткова навігація">
+
+        <h2 class="mb-4 text-lg font-bold">
+          Навігація
+        </h2>
+
+        <ul class="space-y-3 text-sm text-[#D1CDD5]"><li><a href="index.html">Головна</a></li><li><a href="catalog.html" aria-current="page">Каталог ігор</a></li><li><a href="about.html">Про нас</a></li><li><a href="contacts.html">Контакти</a></li></ul>
+
+      </nav>
+
+    <div>
+        <h2 class="mb-4 text-lg font-bold">Медіа та розташування</h2>
+        <ul class="space-y-2 text-[#D1CDD5]">
+          <li><a class="hover:text-white" href="catalog.html#video">Відеоогляд</a></li>
+          <li><a class="hover:text-white" href="contacts.html#location">Карта та погода</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="mt-10 border-t border-white/20 pt-6
+                text-center text-sm text-[#D1CDD5]">
+
+      <p>© 2026 Кубики&amp;Карти. Усі права захищені.</p>
+
+    </div>
+
+  </div>
+
+</footer>
+</body>
+</html>

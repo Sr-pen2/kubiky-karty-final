@@ -25,22 +25,6 @@
     });
   });
 
-const recommendations = {
-  discussion: "Спробуйте «Бункер», якщо любите дискусії та аргументацію.",
-  creative: "Спробуйте Dixit, щоб пограти в асоціації з ілюстрованими картками.",
-  cooperative: "Шукайте кооперативну гру, у якій уся команда має спільну мету."
-};
-const mood = document.getElementById("game-mood");
-const result = document.getElementById("quiz-result");
-
-document.getElementById("game-quiz").addEventListener("submit", event => {
-  event.preventDefault();
-  result.textContent = recommendations[mood.value];
-});
-mood.addEventListener("change", () => {
-  result.textContent = "";
-});
-
 const weather = document.getElementById("weather-status");
 const forecastUrl = "https://api.open-meteo.com/v1/forecast?latitude=49.84&longitude=24.03&current=temperature_2m,wind_speed_10m";
 
@@ -60,14 +44,14 @@ async function loadWeather() {
   }
 }
 
-if ("IntersectionObserver" in window) {
+if (weather && "IntersectionObserver" in window) {
   const observer = new IntersectionObserver(entries => {
     if (!entries.some(entry => entry.isIntersecting)) return;
     observer.disconnect();
     loadWeather();
   }, { rootMargin: "200px" });
   observer.observe(weather);
-} else {
+} else if (weather) {
   loadWeather();
 }
 

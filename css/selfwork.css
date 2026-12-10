@@ -1,0 +1,64 @@
+nav a[aria-current="page"] {
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+header nav a { display: flex; align-items: center; min-height: 48px; }
+main { min-height: 58vh; }
+.page-intro, #catalog { padding: clamp(2rem, 6vw, 4rem) 0; }
+.page-intro { text-align: center; }
+.page-intro h1, #catalog h1 {
+  font-size: clamp(1.85rem, 5vw, 2.6rem);
+  line-height: 1.2;
+  font-weight: 900;
+  margin-bottom: .65rem;
+}
+.section-jump { margin: 1rem 0 1.5rem; text-align: center; }
+.section-jump a, .game-card a, #quiz-result a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  text-decoration: underline;
+  text-underline-offset: .22em;
+  font-weight: 700;
+}
+.games-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,16rem),1fr)); gap: 1rem; }
+.game-card {
+  padding: 1.25rem;
+  border-radius: 1rem;
+  background: #fff;
+  border: 1px solid #d5c9be;
+  scroll-margin-top: 1rem;
+}
+.game-card:target { outline: 3px solid #2a5b4e; outline-offset: 2px; }
+.game-card h2 { font-size: 1.25rem; font-weight: 900; margin-bottom: .4rem; }
+.game-card p + p { margin: .6rem 0; }
+.game-card img { width: 100%; height: auto; max-height: 10rem; object-fit: cover; border-radius: .65rem; margin-bottom: .75rem; }
+.quiz-form {
+  max-width: 36rem;
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 1rem;
+  text-align: left;
+  margin: 1.25rem auto;
+}
+.quiz-field label { display: block; font-weight: 700; margin-bottom: .25rem; }
+.quiz-field input, .quiz-field select {
+  width: 100%;
+  min-height: 48px;
+  padding: .6rem;
+  background: white;
+  color: #1e1b24;
+  border: 1px solid #6b7280;
+  border-radius: .5rem;
+}
+.quiz-form button { grid-column: 1/-1; min-height: 48px; }
+#quiz-result:not(:empty) { max-width: 36rem; margin: 0 auto; }
+@media (max-width: 540px) { .quiz-form { grid-template-columns: 1fr; } }
+@media (min-width: 768px) and (max-width: 959px) { header > div > div > a:last-of-type { display: none; } }
+#quiz { padding-top: 2rem; }
+.quiz-form { width: 100%; }
+.quiz-form button { background: #fff; color: #1e1b24; }
+.quiz-form button:hover { background: #fdfbf7; }
+#quiz .cta-panel p { max-width: 36rem; font-size: 1rem; }
+#quiz-result a { color: #fff; }
